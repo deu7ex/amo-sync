@@ -1,0 +1,9 @@
+# Исключаем шаблон
+AmoCRM.tpl.gs
+
+# Исключаем node_modules и прочий мусор
+node_modules/**
+npm-debug.log
+.DS_Store
+build.js
+.env
